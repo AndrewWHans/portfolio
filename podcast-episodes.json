@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "videoId": "6C9xKZC2Jr8",
+      "title": "How I Built an Accounting Firm Without Being an Accountant | Paul Anthony",
+      "thumbnail": "https://i.ytimg.com/vi/6C9xKZC2Jr8/hq720.jpg"
+    },
+    {
       "videoId": "E3dzMa5jsBw",
       "title": "Building a Coffee Company with a Mission | Izaiah Steury & Daniel Cuesta",
       "thumbnail": "https://i.ytimg.com/vi/E3dzMa5jsBw/hq720.jpg"
@@ -52,6 +57,6 @@
     }
   ],
   "syncStatus": "current",
-  "lastSyncedAt": "2026-12-13T21:51:05.563Z",
-  "lastAttemptedAt": "2026-12-13T21:51:05.563Z"
+  "lastSyncedAt": "2026-12-14T14:23:20.717Z",
+  "lastAttemptedAt": "2026-12-14T14:23:20.717Z"
 }
